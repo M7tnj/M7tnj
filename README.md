@@ -4,7 +4,7 @@
 
 <img src="assets/tagline-typing.svg" width="620" alt="Typewriter: I teach machines to read biology — from virus genomes to patient outcomes" />
 
-**Multi Modal Data Analytics** — medical student in Oman, bioinformatician everywhere else
+**Multi Modal Data Analytics** —
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-mostafa--tamiminezhad-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mostafa-tamiminezhad)
 [![ORCID](https://img.shields.io/badge/ORCID-0000--0001--7219--7613-A6CE39?style=for-the-badge&logo=orcid&logoColor=white)](https://orcid.org/0000-0001-7219-7613)
