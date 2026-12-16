@@ -17,7 +17,7 @@
 
 ## ⇢ The short version
 
-I'm **Mostafa Tamiminezhad** — a medical student in Oman who builds the data side of biology. I teach machines to read genomes, transcriptomes and patient timelines: calibrated classifiers for BK polyomavirus sub-lineages, differential-expression pipelines for kidney research, and a survival-analysis portal that runs five models over 500 patient trajectories.
+I'm **Mostafa Tamiminezhad** — I teach machines to read genomes, transcriptomes and patient timelines: calibrated classifiers for BK polyomavirus sub-lineages, differential-expression pipelines for kidney research, and a survival-analysis portal that runs five models over 500 patient trajectories.
 
 Everything below is built to be **reproducible**: pinned random seeds, restart-and-run-all notebooks, fold-safe validation, disclosed protocol deviations, and honest baselines.
 
