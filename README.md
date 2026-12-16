@@ -21,15 +21,7 @@ I'm **Mostafa Tamiminezhad** — I teach machines to read genomes, transcriptome
 
 Everything below is built to be **reproducible**: pinned random seeds, restart-and-run-all notebooks, fold-safe validation, disclosed protocol deviations, and honest baselines.
 
-| | |
-|---|---|
-| 🩺 **Medicine** | pursued in **Oman** |
-| 🧬 **Virus genomics** | BK polyomavirus VP1 — de novo sub-lineage identification with confidence tiers |
-| 🤖 **Calibrated ML** | SVM-primary classifier over k-mer features · CV balanced accuracy **0.896** |
-| 📊 **Survival analysis** | CHRONOS-CKD — Cox PH · RSF · GBM · NN · Attention NN on a 500-patient cohort |
-| 🧮 **Transcriptomics** | limma / RMA / GSEA pipelines · one study resolving **8,596 DEGs** |
-| 🎓 **Verified** | JHU-issued certificate · ORCID iD `0000-0001-7219-7613` |
-| 🎙 **Teaching** | 9-part bioinformatics curriculum in **Persian** on YouTube — [@adatadoc](https://www.youtube.com/@adatadoc) |
+
 
 ## ⇢ Featured research systems
 
